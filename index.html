@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dushyant Sharma — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Dushyant Sharma, a full-stack developer building fast, accessible web applications." />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-bracket">&lt;</span><span class="logo-accent">Dushyant Sharma</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <ul>
+          <li><a href="#about" class="nav-link"><span class="nav-index"></span>About</a></li>
+          <li><a href="#experience" class="nav-link"><span class="nav-index"></span>Experience</a></li>
+          <li><a href="#projects" class="nav-link"><span class="nav-index"></span>Projects</a></li>
+          <li><a href="#skills" class="nav-link"><span class="nav-index"></span>Skills</a></li>
+          <li><a href="#contact" class="nav-link"><span class="nav-index"></span>Contact</a></li>
+        </ul>
+        <a href="data/Resume.pdf" download class="btn btn-primary nav-cta">Download CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          
+          <h1 class="hero-title">
+            Hi, I'm <span class="accent">Dushyant Sharma</span> —<br class="hero-break" />
+            a Full-Stack Developer
+          </h1>
+          <p class="hero-sub">
+            I design and build clean, responsive web applications — from the first
+            wireframe to production deploy. Currently open to junior full-stack roles
+            and select freelance work.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="hireMeBtn">
+              <span class="btn-icon" aria-hidden="true">&#9679;</span> Hire Me
+            </button>
+            <a href="data/Resume.pdf" download class="btn btn-primary btn-primary-alt">
+              <span class="btn-icon" aria-hidden="true">&darr;</span> Download CV
+            </a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="hero-stat">
+              <dt>2+</dt>
+              <dd>Years building for the web</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>12</dt>
+              <dd>Projects shipped</dd>
+            </div>
+            
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <div class="code-tabs">
+                <span class="code-tab code-tab-active">
+                  <svg class="code-tab-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4.5 2h5.7l3.3 3.3v8.2a.5.5 0 0 1-.5.5h-8.5a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5Z" opacity="0.35"/><path fill="currentColor" d="M10.2 2v3.3h3.3z"/></svg>
+                  profile.js
+                </span>
+                <span class="code-tab">about.md</span>
+              </div>
+              <span class="code-window-dot" aria-hidden="true"></span>
+            </div>
+            <div class="code-window-body">
+              <pre class="code-block"><code
+                ><span class="code-line"><span class="ln">1</span><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> <span class="tok-punc">{</span></span
+                ><span class="code-line"><span class="ln">2</span>&nbsp;&nbsp;<span class="tok-key">name:</span> <span class="tok-str">"Dushyant Sharma"</span><span class="tok-punc">,</span></span
+                ><span class="code-line"><span class="ln">3</span>&nbsp;&nbsp;<span class="tok-key">role:</span> <span class="tok-str">"<span id="typewriter"></span><span class="cursor" aria-hidden="true">&#9608;</span>"</span></span
+                ><span class="code-line"><span class="ln">4</span>&nbsp;&nbsp;<span class="tok-key">focus:</span> <span class="tok-punc">[</span><span class="tok-str">"Accessible UI"</span><span class="tok-punc">,</span> <span class="tok-str">"Clean APIs"</span><span class="tok-punc">,</span> <span class="tok-str">"Fast loads"</span><span class="tok-punc">],</span></span
+                ><span class="code-line"><span class="ln">5</span><span class="tok-punc">};</span></span
+              ></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container">
+        
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-photo">
+            <div class="photo-frame">
+              <img src="images/profile.jpeg" alt="Portrait of Dushyant Sharma" />
+            </div>
+            <a href="data/Resume.pdf" download class="btn btn-text about-cv-link">&darr; Download full CV (PDF)</a>
+          </div>
+
+          <div class="about-content">
+            <p>
+              I'm a front-end leaning full-stack developer who enjoys turning rough ideas into
+              interfaces people actually want to use. I care about clean markup, readable CSS,
+              and JavaScript that does exactly what it says on the tin — and I've spent the
+              last two years turning that care into shipped work for real clients and users.
+            </p>
+            <p>
+              My approach starts with the fundamentals: semantic HTML, a considered type and
+              color system, and layouts that hold up from a 4K monitor down to a phone in
+              portrait mode. From there I layer in just enough JavaScript to make an interface
+              feel responsive — never more than the problem calls for.
+            </p>
+
+            <button class="btn btn-text" id="moreAboutBtn" aria-expanded="false" aria-controls="moreAbout">
+              + More about me
+            </button>
+
+            <div class="more-about" id="moreAbout" hidden>
+              <div class="about-detail">
+                <h3>Education</h3>
+                <p>Pursuing B.Tech in GLA University Mathura. Currently in my 3rd year and will complete in 2028.</p>
+              </div>
+              <div class="about-detail">
+                <h3>Career Goals</h3>
+                <p>Grow into a full-stack role where I can own features end to end, work closely with design, and eventually mentor junior developers.</p>
+              </div>
+              <div class="about-detail">
+                <h3>Interests</h3>
+                <p>Generative art, Problem Solving, Open source contributions, Learning new technologies, and reading sci-fi.</p>
+              </div>
+              <div class="about-detail">
+                <h3>Experience</h3>
+                <p>I am currently gaining practical experience by building responsive web applications and learning Full Stack Web Development. I have worked on projects using HTML, CSS, JavaScript, Node.js, Express.js, Git and GitHub as part of my coursework and self-learning..</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <img src="images/Project1.webp" alt="Employee Dashboard">
+
+                <div class="project-content">
+
+                    <h3>Employee Management Dashboard</h3>
+
+                    <p>
+                        A responsive employee management dashboard displaying employee details, 
+                        departments, attendance, and performance using HTML, CSS, and JavaScript.
+                    </p>
+
+                    <div class="tech-stack">
+
+                        <span>HTML</span>
+
+                        <span>CSS</span>
+
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/Dushyant-Sharma-13/Employee-Management-System.git" target="_blank" rel="noopener">
+                          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                          GitHub
+                        </a>
+
+                        <a href="https://dusynat-sharma-ems.netlify.app/" target="_blank" rel="noopener">
+                          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.5 2.5H3a1 1 0 0 0-1 1V13a1 1 0 0 0 1 1h9.5a1 1 0 0 0 1-1V9.5M9.5 1.5H14.5V6.5M14 2 7.5 8.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                          Live Demo
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+           <div class="project-card">
+
+                <img src="images/project2.avif" alt="Portfolio Website">
+
+                <div class="project-content">
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A responsive portfolio website showcasing my profile,
+                        technical skills, projects and contact information with a
+                        clean and modern user interface.
+                    </p>
+
+                    <div class="tech-stack">
+
+                        <span>HTML</span>
+
+                        <span>CSS</span>
+
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/Dushyant-Sharma-13/Portfolio-Project.git" target="_blank" rel="noopener">
+                          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                          GitHub
+                        </a>
+
+                        <a href="https://portfolio-five-ecru-9ff9umbnv0.vercel.app/" target="_blank" rel="noopener">
+                          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.5 2.5H3a1 1 0 0 0-1 1V13a1 1 0 0 0 1 1h9.5a1 1 0 0 0 1-1V9.5M9.5 1.5H14.5V6.5M14 2 7.5 8.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                          Live Demo
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills" id="skills">
+      <div class="container">
+        
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-columns">
+          <div class="skills-group">
+            <h3 class="skills-group-title">Languages</h3>
+            <div class="skills-grid">
+
+              <div class="skill-card" data-level="65">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#3E5C8A">C</span>
+                  <span class="skill-ring-percent">65%</span>
+                </div>
+                <p class="skill-name">C</p>
+              </div>
+
+              <div class="skill-card" data-level="72">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#3776AB">Py</span>
+                  <span class="skill-ring-percent">72%</span>
+                </div>
+                <p class="skill-name">Python</p>
+              </div>
+
+              <div class="skill-card" data-level="60">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#E76F00">Jv</span>
+                  <span class="skill-ring-percent">60%</span>
+                </div>
+                <p class="skill-name">Java</p>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Frontend</h3>
+            <div class="skills-grid">
+
+              <div class="skill-card" data-level="90">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#E4713D">H</span>
+                  <span class="skill-ring-percent">90%</span>
+                </div>
+                <p class="skill-name">HTML</p>
+              </div>
+
+              <div class="skill-card" data-level="85">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#3F8FD1">C</span>
+                  <span class="skill-ring-percent">85%</span>
+                </div>
+                <p class="skill-name">CSS</p>
+              </div>
+
+              <div class="skill-card" data-level="75">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#D9B23C">JS</span>
+                  <span class="skill-ring-percent">75%</span>
+                </div>
+                <p class="skill-name">JavaScript</p>
+              </div>
+
+              <div class="skill-card" data-level="65">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#7C5CD9">B</span>
+                  <span class="skill-ring-percent">65%</span>
+                </div>
+                <p class="skill-name">Bootstrap</p>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Tools &amp; Workflow</h3>
+            <div class="skills-grid">
+
+              <div class="skill-card" data-level="70">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#E4573D">Gt</span>
+                  <span class="skill-ring-percent">70%</span>
+                </div>
+                <p class="skill-name">Git</p>
+              </div>
+
+              <div class="skill-card" data-level="70">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#4B5A6B">Hb</span>
+                  <span class="skill-ring-percent">70%</span>
+                </div>
+                <p class="skill-name">GitHub</p>
+              </div>
+
+              <div class="skill-card" data-level="60">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#C24BC2">Fg</span>
+                  <span class="skill-ring-percent">60%</span>
+                </div>
+                <p class="skill-name">Figma</p>
+              </div>
+
+              <div class="skill-card" data-level="55">
+                <div class="skill-ring-wrap">
+                  <svg class="skill-ring" viewBox="0 0 120 120" aria-hidden="true">
+                    <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fill" cx="60" cy="60" r="52"></circle>
+                  </svg>
+                  <span class="skill-badge" style="--badge-color:#3CAE7A">Api</span>
+                  <span class="skill-ring-percent">55%</span>
+                </div>
+                <p class="skill-name">REST APIs</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-note">
+          <p><strong>Currently learning:</strong> Node.js, React, and PostgreSQL — building toward full-stack projects with a real backend.</p>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Let's Talk</h2>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>Have a project in mind, or just want to say hi? My inbox is open — and my CV is one click away if you'd rather read the full story first.</p>
+            <a href="data/Resume.pdf" download class="btn btn-ghost contact-cv-btn">&darr; Download CV (PDF)</a>
+            <ul class="contact-list">
+              <li><span class="contact-key">Email</span> <a href="mailto:dushyant14391sharma@gmail.com">dushyant14391sharma@gmail.com</a></li>
+              <li><span class="contact-key">Phone</span> <span>+91 6269044780</span></li>
+              <li><span class="contact-key">LinkedIn</span> <a href="https://www.linkedin.com/in/dushyant-sharma-71b9a2377/" target="_blank" rel="noopener">linkedin.com/in/dushyant-sharma</a></li>
+              <li><span class="contact-key">GitHub</span> <a href="https://github.com/Dushyant-Sharma-13" target="_blank" rel="noopener">github.com/Dushyant-Sharma-13</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project..."></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-success" id="formSuccess" hidden>Thanks! Your message has been noted — I'll reply soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Dushyant Sharma. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top" hidden>&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
